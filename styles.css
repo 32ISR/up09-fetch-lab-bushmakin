@@ -61,6 +61,15 @@ body {
 .card__title {
     font-size: 18px;
 }
+.card__author {
+    font-size: 14px;
+    color: #374151;
+}
+.card__meta {
+    font-size: 13px;
+    color: #6b7280;
+    flex: 1;
+}
 .card__text {
     font-size: 14px;
     color: #6b7280;
@@ -71,6 +80,16 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+.card__rating {
+    font-weight: 700;
+}
+.card__format {
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #e0e7ff;
+    color: #3730a3;
 }
 .card__price {
     font-weight: 700;
